@@ -2,6 +2,16 @@
 
 > [← Help Index](../00-index.md) · Category: [Extending Amplenote](./index.md) · [Source ↗](https://www.amplenote.com/help/ai_mcp_server_connect_amplenote_claude_codex)
 
+## Update: It's possible to use Claude & Codex on mobile devices
+
+[**Read more about the OpenAI Plugin and Anthropic Connector that are available for Amplenote subscribers**](https://www.amplenote.com/help/openai_plugin_anthropic_connector_integration_setup) as of Q4 2026.
+
+## Original Article resumes:
+
+For subscribers with an Unlimited plan or above, Amplenote offers a powerful connection option to let a frontier LLM read through your notes and write/proofread/edit or search your note content.
+
+This connection is called an "MCP Server." As of its v1 debut in 2026, the process of enabling your local MCP server requires a few steps of one-time setup. This page details the necessary setup.
+
 ## Overview
 
 Amplenote offers an MCP Server connection for Unlimited plan subscribers and above, allowing frontier LLMs like Claude and Codex to read, write, edit, and search notes through a local desktop integration.
@@ -39,6 +49,12 @@ MCP Server access requires an Unlimited or Founder subscription level.
 4. If other MCP servers exist, add amplenote as a new entry within the `mcpServers` object
 5. Save and completely restart Claude Desktop
 6. Verify "amplenote" appears in the MCP/tools indicator
+
+Claude [may ask for permission](https://images.amplenote.com/e1ba1208-5939-11f1-bbdf-e1e16f5f5509/81fb428d-c3b3-4af4-b47f-f72368bd5425.png) before using tools that read or modify your notes. Review the requested operation before approving it. [Example output when querying for a summary of recent notes about Amplenote branding](https://images.amplenote.com/e1ba1208-5939-11f1-bbdf-e1e16f5f5509/bdf98ab2-6568-4b4f-87be-536e75697042.png).
+
+![Claude asking for permission before using Amplenote tools](https://images.amplenote.com/e1ba1208-5939-11f1-bbdf-e1e16f5f5509/81fb428d-c3b3-4af4-b47f-f72368bd5425.png)
+
+![Example output when querying for a summary of recent notes about Amplenote branding](https://images.amplenote.com/e1ba1208-5939-11f1-bbdf-e1e16f5f5509/bdf98ab2-6568-4b4f-87be-536e75697042.png)
 
 ![Editing the Claude Desktop config to add the Amplenote MCP server](https://images.amplenote.com/e1ba1208-5939-11f1-bbdf-e1e16f5f5509/bd97dcff-d6a5-47e5-bdfd-b9a828d30300.png)
 
@@ -87,6 +103,36 @@ Before using the MCP connection, confirm:
 - MCP toggle is enabled in Settings
 - Your LLM app shows amplenote as connected
 - Your first instruction explicitly names Amplenote
+
+## Examples and use case idea prompts
+
+The MCP server exposes Amplenote operations to the LLM so it can read, search, create, and update information in your workspace. Conceptually, many operations mirror what Amplenote plugins can do through the App Interface: create notes, search notes, retrieve note content as markdown, insert note content, insert tasks, update tasks, get task domains, and navigate to notes or tasks. Amplenote's plugin API documents these capabilities, including `app.createNote`, `app.filterNotes`, `app.searchNotes`, `app.getNoteContent`, `app.insertNoteContent`, `app.insertTask`, `app.updateTask`, and `app.getTaskDomains`.
+
+The highest leverage MCP use cases are those that use it to review and change a set of notes in one command.
+
+### Update a set of tagged notes
+
+> Review all notes tagged "gitclear/help" and search for any references to navigation tabs. When a note references the "Work in Review" tab, change it to specify the "Retrospective" tab. Where there is a screenshot of the tab, remove the screenshot. Keep a running tab of changed notes in a "GitClear MCP Updates" note that you create and write to. Specifically call out routes where a screenshot was removed.
+
+### Recommend note changes
+
+> Review all notes tagged "amplenote/help" that have not been updated in at least 18 months. We will create a table, with a link to each old note, and columns that help identify the value of upgrading it. Assess the staleness of each note by parsing Amplenote's current features listed at https://www.amplenote.com and https://www.noteapps.info/apps/amplenote. In the "Upgrade opportunities" column, give a prioritized list of which sections could be amended or improved. Create a 1-5 rating on how imperative this page is to modernize.
+
+### Integrate into network
+
+> Let's tighten the connectivity between my GitClear help pages. Please review all notes that have been created in the past 12 months with the "gitclear/help" tag. If the note's content is related to a different note, ensure a "Related links" section exists at the bottom of the note, and make a bullet list of links to notes that discuss similar or "add on" content. Prefer to link to a specific section within a note for the highest-relevance connection.
+
+### Find a note from partial memory
+
+> Search Amplenote for the note where I wrote about meeting a founder at a coffee shop. I think it was created in March or April? Show me the best matches and explain why each one might be the right note.
+
+### Mood tracking and reflection
+
+> Find my recent mood-tracking notes or daily jots. Summarize patterns between mood, exercise, and task completion. Create a short reflection note with three suggested experiments for next week.
+
+### Add tags or organize notes
+
+> Find notes about "AI ROI" that are not tagged `gitclear/ai-roi`. Show me the candidates first, then add the tag after I approve.
 
 ## Use Case Examples
 

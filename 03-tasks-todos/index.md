@@ -14,6 +14,7 @@ Creating, scheduling, scoring, linking, and organizing tasks.
 - [Hide (snooze) a task until later](./different_ways_to_hide_a_task.md) — Snooze or hide tasks until a later time.
 - [How does Task Score work?](./tasks_and_todos_task_score.md) — Understand how Task Score prioritizes your tasks.
 - [How to add images, videos, text, and other details to a task?](./add-details-text-image-to-task.md) — Attach images, videos, text, and details to a task.
+- [Kanban Board aka Todo List in Column, Trello-Lite](./kanban_multiple_todo_list_columns_in_note.md) — Turn part of a note into a multi-column Kanban board for grouping tasks by stage, with drag-and-drop, column colors, and width options.
 - [Keyboard-driven ! Task Commands Menu](./task_commands_menu.md) — Use the ! Task Commands Menu to edit tasks via keyboard.
 - [Linking tasks: Block, Mirror, Implement Goal, and basic connections](./task_dependencies_block_task_implement_goal_task_mirror_or_connect_task.md) — Create task dependencies and links between tasks.
 - [Nested tasks and subtasks](./nested_tasks_subtasks_when_to_create_how_to_use.md) — When and how to create nested tasks and subtasks.

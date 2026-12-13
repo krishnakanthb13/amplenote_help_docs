@@ -2,9 +2,13 @@
 
 > [← Help Index](../00-index.md) · Category: [Use Cases](./index.md) · [Source ↗](https://www.amplenote.com/help/bespoke_kanban_board)
 
-## New as of October 2024
+## New as of November 2026
 
-A community-submitted plugin enables Kanban boards inside Amplenote: **Kanban by Krishna Kanth B**
+Amplenote now officially supports the [Kanban Element](https://www.amplenote.com/help/kanban_multiple_todo_list_columns_in_note).
+
+[There are also multiple plugins available](https://www.amplenote.com/plugins?sort_by=trending&search_term=kanban).
+
+The legacy option below has the benefit that it allows your Kanban tasks to reside within different notes, if you want to filter by note, or tag notes differently.
 
 ---
 

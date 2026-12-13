@@ -1,6 +1,6 @@
 # Amplenote Help Center — Master Index
 
-A local markdown mirror of the entire [Amplenote Help Center](https://www.amplenote.com/help). Every help article is captured in its own file, grouped into ordered category folders, each with its own index, and all linked from here. **224 articles across 18 categories.**
+A local markdown mirror of the entire [Amplenote Help Center](https://www.amplenote.com/help). Every help article is captured in its own file, grouped into ordered category folders, each with its own index, and all linked from here. **229 articles across 18 categories.**
 
 > **This is the master index — start here.** Named `00-index.md` so it always sorts to the top.
 
@@ -20,7 +20,7 @@ Each article file links back to its original `amplenote.com/help/<slug>` page in
 1. [Start Here & Overview](./00-start-here/index.md) — 5 articles
 2. [Capture: Jots & Amplecap](./01-capture-jots-amplecap/index.md) — 16 articles
 3. [Notes & Writing](./02-notes-writing/index.md) — 18 articles
-4. [Tasks & Todo Lists](./03-tasks-todos/index.md) — 19 articles
+4. [Tasks & Todo Lists](./03-tasks-todos/index.md) — 20 articles
 5. [Calendars & Scheduling](./04-calendars-scheduling/index.md) — 17 articles
 6. [Organize Everything](./05-organize/index.md) — 16 articles
 7. [Devices & Syncing](./06-devices-syncing/index.md) — 12 articles
@@ -28,13 +28,13 @@ Each article file links back to its original `amplenote.com/help/<slug>` page in
 9. [Search, Lookup & Navigation](./08-search-navigation/index.md) — 11 articles
 10. [Sharing & Publishing](./09-sharing-publishing/index.md) — 13 articles
 11. [Import & Export](./10-import-export/index.md) — 14 articles
-12. [Use Cases](./11-use-cases/index.md) — 11 articles
+12. [Use Cases](./11-use-cases/index.md) — 12 articles
 13. [Account & Subscriptions](./12-account-subscriptions/index.md) — 14 articles
-14. [Make it Sparkle](./13-make-it-sparkle/index.md) — 9 articles
+14. [Make it Sparkle](./13-make-it-sparkle/index.md) — 10 articles
 15. [Goals, Forums & Social](./14-goals-forums-social/index.md) — 8 articles
-16. [Extending Amplenote](./15-extending-amplenote/index.md) — 10 articles
+16. [Extending Amplenote](./15-extending-amplenote/index.md) — 11 articles
 17. [Plugins](./16-plugins/index.md) — 15 articles
-18. [Concepts & Terminology](./17-concepts-terminology/index.md) — 6 articles
+18. [Concepts & Terminology](./17-concepts-terminology/index.md) — 7 articles
 
 ---
 
@@ -94,7 +94,7 @@ Each article file links back to its original `amplenote.com/help/<slug>` page in
 
 ## 4. Tasks & Todo Lists
 
-> Folder: [`03-tasks-todos/`](./03-tasks-todos/index.md)  ·  19 articles
+> Folder: [`03-tasks-todos/`](./03-tasks-todos/index.md)  ·  20 articles
 
 - [Assign/delegate tasks](./03-tasks-todos/task_assignment_delegation.md) — Assign or delegate tasks to other people in shared notes.
 - [Batch moving & updating tasks, batch changing Task Score](./03-tasks-todos/batch_changes_in_notes_move_delete_task_score.md) — Select multiple tasks to move, delete, or change their score at once.
@@ -106,6 +106,7 @@ Each article file links back to its original `amplenote.com/help/<slug>` page in
 - [Hide (snooze) a task until later](./03-tasks-todos/different_ways_to_hide_a_task.md) — Snooze or hide tasks until a later time.
 - [How does Task Score work?](./03-tasks-todos/tasks_and_todos_task_score.md) — Understand how Task Score prioritizes your tasks.
 - [How to add images, videos, text, and other details to a task?](./03-tasks-todos/add-details-text-image-to-task.md) — Attach images, videos, text, and details to a task.
+- [Kanban Board aka Todo List in Column, Trello-Lite](./03-tasks-todos/kanban_multiple_todo_list_columns_in_note.md) — Turn part of a note into a multi-column Kanban board for grouping tasks by stage, with drag-and-drop, column colors, and width options.
 - [Keyboard-driven ! Task Commands Menu](./03-tasks-todos/task_commands_menu.md) — Use the ! Task Commands Menu to edit tasks via keyboard.
 - [Linking tasks: Block, Mirror, Implement Goal, and basic connections](./03-tasks-todos/task_dependencies_block_task_implement_goal_task_mirror_or_connect_task.md) — Create task dependencies and links between tasks.
 - [Nested tasks and subtasks](./03-tasks-todos/nested_tasks_subtasks_when_to_create_how_to_use.md) — When and how to create nested tasks and subtasks.
@@ -246,10 +247,11 @@ Each article file links back to its original `amplenote.com/help/<slug>` page in
 
 ## 12. Use Cases
 
-> Folder: [`11-use-cases/`](./11-use-cases/index.md)  ·  11 articles
+> Folder: [`11-use-cases/`](./11-use-cases/index.md)  ·  12 articles
 
 - [Building habits (flexible recurrence)](./11-use-cases/habit_building_with_flexible_recurrence.md) — Build habits and long-term goals using flexible recurring tasks.
 - [Creating a bespoke Kanban Board](./11-use-cases/bespoke_kanban_board.md) — Emulate a drag-and-drop Kanban board using state-notes and tags.
+- [Different Ways to Let a Cloud Agent Work Ahead of You](./11-use-cases/use_cases_for_plugins_connectors_working_for_you.md) — Six prompt patterns for letting a cloud agent (Dot/Duet, ChatGPT Plugin, Claude Connector) work ahead of you: head starts, cherry-picking, barnacle tasks, pulse checks, planning, and meeting prep.
 - [Getting the best out of Amplenote without paying](./11-use-cases/guide_to_paid_amplenote_without_actually_paying_2023.md) — Earn paid features for free as a developer, scholar, booster, helper, or referrer.
 - [How the CEO of Amplenote chooses what to work on every day](./11-use-cases/how_the_ceo_of_amplenote_chooses_what_to_work_on.md) — A personal productivity system for managing 5,000+ tasks.
 - [How to QUICKLY capture tasks (create an Inbox)](./11-use-cases/capture_tasks_inside_an_inbox.md) — Fast methods to capture tasks across mobile, desktop, and external sources.
@@ -281,13 +283,14 @@ Each article file links back to its original `amplenote.com/help/<slug>` page in
 
 ## 14. Make it Sparkle
 
-> Folder: [`13-make-it-sparkle/`](./13-make-it-sparkle/index.md)  ·  9 articles
+> Folder: [`13-make-it-sparkle/`](./13-make-it-sparkle/index.md)  ·  10 articles
 
 - [Appearance Control: Configuring "Theme" and "Light/Dark" Preferences](./13-make-it-sparkle/control_appearance_settings.md) — Set light/dark mode, themes, and task-completion celebration effects under Appearance settings.
 - [Batch updating Task Score based on goals or custom criteria](./13-make-it-sparkle/agent_pro_task_scoring.md) — Use Agent Pro's LLM Task Rescorer to batch-prioritize tasks by custom criteria.
 - [Connect Amplenote to other apps using Siri Shortcuts, IFTTT or Pipedream](./13-make-it-sparkle/api_automation_pipedream_iffft.md) — Automate Amplenote actions and API integrations via Siri Shortcuts, IFTTT, and Pipedream.
 - [Controlling "Standard" vs "Full" width layout for notes](./13-make-it-sparkle/full_width_vs_standard_note_width.md) — Compare and configure Standard versus Full note width, account-wide or per note.
 - [Create your own styled blog with instant updating to replace Wordpress](./13-make-it-sparkle/custom_css_blogging_platform_use_case.md) — Publish live-updating, custom-CSS-styled blog posts by embedding Amplenote notes into hosting platforms.
+- [Focus Mode](./13-make-it-sparkle/focus_mode.md) — Unlimited/Founder option to hide all app chrome while writing, toggled from the Profile icon or Ctrl/Cmd+\, with edges fading until hovered.
 - [Handwriting and drawing (native iPad and Excalidraw)](./13-make-it-sparkle/handwriting_drawing_in_notes.md) — Draw in notes using native iPad tools or the Excalidraw plugin with shortcuts.
 - [Inspire yourself with beautiful note background styles](./13-make-it-sparkle/styling_note_page_appearance_background_image_and_color.md) — Apply background images and colors to notes via Edit Page Style options.
 - [Project Retrospectives: Stylish, Shareable Breakdown of What Got Done](./13-make-it-sparkle/generate_completed_task_retrospective_per_month_quarter.md) — A Spotify-Wrapped-style visual summary of completed work for the past quarter.
@@ -308,10 +311,11 @@ Each article file links back to its original `amplenote.com/help/<slug>` page in
 
 ## 16. Extending Amplenote
 
-> Folder: [`15-extending-amplenote/`](./15-extending-amplenote/index.md)  ·  10 articles
+> Folder: [`15-extending-amplenote/`](./15-extending-amplenote/index.md)  ·  11 articles
 
 - [Amplenote roadmap via feature voting](./15-extending-amplenote/feature_voting_roadmap_planning.md) — How public and supporter voting boards plus founder vision shape the product roadmap.
 - [Claude & Codex: Enable MCP access to read and write notes on desktop](./15-extending-amplenote/ai_mcp_server_connect_amplenote_claude_codex.md) — Setting up the desktop MCP server so Claude or Codex can read and edit notes.
+- [Connecting to cloud agents as a Plugin (OpenAI) or Connector (Anthropic)](./15-extending-amplenote/openai_plugin_anthropic_connector_integration_setup.md) — Connect Amplenote to OpenAI as a ChatGPT Plugin or to Anthropic as a Claude Connector (Pro+), what cloud agents can do, and how it compares to Desktop MCP.
 - [Guide to Building Plugins (Beginner to Advanced)](./15-extending-amplenote/guide_to_developing_amplenote_plugins.md) — Creating, debugging, and iterating on plugins from in-note code blocks to IDE workflows.
 - [Installing & Using Amplenote Plugins](./15-extending-amplenote/installing_and_using_plugins.md) — Three install methods, managing and updating plugins, plus security and performance notes.
 - [Mood Rating Overview](./15-extending-amplenote/mood_energy_level_rating_overview_benefits.md) — Tracking daily mood and energy to spot productivity patterns, with encrypted export options.
@@ -343,11 +347,12 @@ Each article file links back to its original `amplenote.com/help/<slug>` page in
 
 ## 18. Concepts & Terminology
 
-> Folder: [`17-concepts-terminology/`](./17-concepts-terminology/index.md)  ·  6 articles
+> Folder: [`17-concepts-terminology/`](./17-concepts-terminology/index.md)  ·  7 articles
 
 - [Assigned Tasks Note: Definition and Usage](./17-concepts-terminology/assigned_task_note_collaborate_with_team_todo_list.md) — A shared note letting teammates assign tasks you can filter from self-created ones.
 - [Daily Agenda Template](./17-concepts-terminology/planning_with_a_daily_agenda.md) — A lightweight scratchpad for collecting tasks when calendar schedules prove unpredictable.
 - [Evergreen Notes: Definition and Recommendations](./17-concepts-terminology/terms_concepts_evergreen_note.md) — Frequently revisited notes, with tips on tagging, aesthetics, and dismissing tasks aggressively.
+- [Getting Instant Support Answers with Help Chat](./17-concepts-terminology/ai_support_help_chat_instant_questions_answered.md) — The auto-installed Help Chat plugin answers questions from Amplenote's help library with citations — access via lower-left button, Quick Open, or `/help`.
 - [Spaced-repetition learning](./17-concepts-terminology/spaced_repetition_learning_use_case.md) — Building repeating-task flashcards with Rich Footnote answers for long-term memorization.
 - [Task Inbox Note: Definition and Recommendations](./17-concepts-terminology/task_inbox_note_explained_with_recommendations.md) — A dedicated note for collecting unorganized tasks, with pinning, aesthetics, and email forwarding.
 - [Victory Value & the "Good Life Algorithm"](./17-concepts-terminology/victory_value_guide_intuition_toward_elevated_mood.md) — How task completion and mood combine into a score measuring progress toward an ideal life.
